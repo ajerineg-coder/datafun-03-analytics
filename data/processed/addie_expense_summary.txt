@@ -1,0 +1,9 @@
+Expense Summary Report (Addie)
+========================================
+
+eating_out: -38.80
+gas: -84.36
+groceries: -127.00
+net_total: 4891.86
+paycheck: 5200.00
+shopping: -57.98
